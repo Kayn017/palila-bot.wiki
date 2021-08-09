@@ -21,7 +21,7 @@ Pour avoir une commande `ping`, mettez
 ```js
 const name = "ping";
 ```
-et l'utilisateur devra taper la commande ainsi
+et l'utilisateur devra taper la commande ainsi <br>
 ![screen_ping_palilabot](https://github.com/Kayn017/palila-bot/blob/main/doc/wiki/img/screen_palila_bot_ping.png)
 
 ### synthax
